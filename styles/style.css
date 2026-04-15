@@ -1,0 +1,127 @@
+* {
+    /*обнуление базовых отступов для всех блоков*/
+    margin: 0; /*внешний отступ*/
+    padding: 0; /*внутренний отступ*/
+    box-sizing: border-box; /*определяет, как вычисляется общая ширина и высота элемента*/
+}
+
+@font-face {
+    /*объявление семейства шрифта*/
+    font-family: Manrope;
+    src: url("../fonts/Manrope.ttf");
+}
+
+@font-face {
+    /*объявление семейства шрифта*/
+    font-family: Cormorant;
+    src: url("../fonts/Cormorant.ttf");
+}
+
+body {
+    font-family: Manrope, serif; /*применение семейства шрифта ко всем текстам, входящим в тело сайта*/
+}
+
+a {
+    /*стили для всех ссылок на сайте*/
+    color: inherit; /*цвет наследуется от родителя*/
+    text-decoration: none; /*отключить базовое декорирование текста*/
+    transition: .3s all; /*плавность для любой смены позиции 0.3с*/
+}
+
+a:hover {
+    /*стили для всех ссылок при наведении*/
+    scale: 1.05; /*масштабирование*/
+}
+
+.flex {
+    display: flex; /*применение сетки flex для блока*/
+}
+
+.main-background {
+    flex-direction: column; /*изменение направления главной оси для flex (вертикально вниз)*/
+    justify-content: space-between; /*расположение блоков по главной оси*/
+    background-image: url("../images/background.jpg"); /*изображение для заднего фона в контейнере*/
+    background-size: cover; /*обрезать изображение заднего фона*/
+    height: 100vh; /*высота 100% от рабочей высоты окна*/
+    background-position-y: bottom; /*картинка заднего фона прижимается к нижней границе блока*/
+}
+
+header {
+    height: 75px; /*высота*/
+    padding: 10px;
+    align-items: center; /*выравнивание по центру для побочной оси flex элемента*/
+    justify-content: space-between;
+}
+
+header img {
+    height: 80%;
+}
+
+button {
+    font-family: Manrope, serif;
+    font-size: 24px; /*размер шрифта*/
+    padding: 10px 30px;
+    border-radius: 9999px; /*закругление краёв блока*/
+    border: none; /*внешний контур для элемента отключается*/
+    background: linear-gradient(31deg, #d8937c, #4b354b);
+    width: max-content; /*ширина - по контенту*/
+    color: white;
+}
+
+.right-header-content {
+    gap: 40px; /*отступ между элементами внутри flex-контейнера*/
+}
+
+nav {
+    color: rgb(235, 241, 241);
+    background: linear-gradient(31deg, #d8937c, #4b354b);
+    border-radius: 9999px;
+    padding: 10px 30px;
+    width: max-content;
+    gap: 30px;
+    align-items: center;
+    line-height: 15px; /*высота текстовой строки*/
+}
+
+.contacts {
+    flex-direction: column;
+    align-items: center;
+    border: 2px #4b354b solid;
+    width: max-content;
+    padding: 5px 30px;
+    border-radius: 9999px;
+}
+
+.main-information {
+    padding: 10px;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.main-information h1 {
+    font-size: 200px;
+    font-weight: 900; /*жирность шрифта*/
+    text-transform: uppercase; /*изменить начертание букв текста на заглавные*/
+    text-align: end;
+    padding-right: 40px;
+    color: #4b354b;
+}
+
+.main-information_text {
+    width: 800px;
+    margin-left: 200px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main-information_text p {
+    font-size: 36px;
+}
+
+.main-information_text h2 {
+    font-size: 48px;
+    line-height: 50px;
+    font-family: "Cormorant", serif;
+    font-weight: 900;
+}
+

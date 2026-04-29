@@ -37,9 +37,70 @@ a:hover {
     display: flex; /*применение сетки flex для блока*/
 }
 
-.main-background {
+.fd-c {
     flex-direction: column; /*изменение направления главной оси для flex (вертикально вниз)*/
-    justify-content: space-between; /*расположение блоков по главной оси*/
+}
+
+.ai-c {
+    align-items: center; /*выравнивание по центру для побочной оси flex элемента*/
+}
+
+.ta-c {
+    text-align: center;
+}
+
+.jc-sb {
+    justify-content: space-between; /*расположение блоков по главной оси по всей ширине родителя*/
+}
+
+.jc-fe {
+    justify-content: flex-end; /*расположение блоков по главной оси, блоки выравниваются в конец относительно главной оси*/
+}
+
+h2, h3 {
+    font-family: "Cormorant", serif;
+    line-height: 50px;
+    font-weight: 900;
+}
+
+h2 {
+    font-size: 48px;
+}
+
+h3 {
+    font-size: 36px;
+}
+
+.g20 {
+    gap: 20px; /*отступ между элементами внутри flex-контейнера*/
+}
+
+section {
+    margin: 80px auto;
+    max-width: 1200px;
+    padding: 0 10px;
+}
+
+button {
+    transition: .3s all;
+    font-family: Manrope, serif;
+    font-size: 24px; /*размер шрифта*/
+    padding: 10px 30px;
+    border-radius: 9999px; /*закругление краёв блока*/
+    border: none; /*внешний контур для элемента отключается*/
+    background: linear-gradient(31deg, #d8937c, #4b354b);
+    width: max-content; /*ширина - по контенту*/
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    scale: 1.05;
+}
+
+/************************************************************************ГЛАВНЫЙ ЭКРАН************************************************************************/
+
+.main-background {
     background-image: url("../images/background.jpg"); /*изображение для заднего фона в контейнере*/
     background-size: cover; /*обрезать изображение заднего фона*/
     height: 100vh; /*высота 100% от рабочей высоты окна*/
@@ -49,27 +110,14 @@ a:hover {
 header {
     height: 75px; /*высота*/
     padding: 10px;
-    align-items: center; /*выравнивание по центру для побочной оси flex элемента*/
-    justify-content: space-between;
 }
 
 header img {
     height: 80%;
 }
 
-button {
-    font-family: Manrope, serif;
-    font-size: 24px; /*размер шрифта*/
-    padding: 10px 30px;
-    border-radius: 9999px; /*закругление краёв блока*/
-    border: none; /*внешний контур для элемента отключается*/
-    background: linear-gradient(31deg, #d8937c, #4b354b);
-    width: max-content; /*ширина - по контенту*/
-    color: white;
-}
-
 .right-header-content {
-    gap: 40px; /*отступ между элементами внутри flex-контейнера*/
+    gap: 40px;
 }
 
 nav {
@@ -79,13 +127,10 @@ nav {
     padding: 10px 30px;
     width: max-content;
     gap: 30px;
-    align-items: center;
     line-height: 15px; /*высота текстовой строки*/
 }
 
 .contacts {
-    flex-direction: column;
-    align-items: center;
     border: 2px #4b354b solid;
     width: max-content;
     padding: 5px 30px;
@@ -94,7 +139,6 @@ nav {
 
 .main-information {
     padding: 10px;
-    flex-direction: column;
     gap: 100px;
 }
 
@@ -110,7 +154,6 @@ nav {
 .main-information_text {
     width: 800px;
     margin-left: 200px;
-    flex-direction: column;
     gap: 20px;
 }
 
@@ -118,10 +161,82 @@ nav {
     font-size: 36px;
 }
 
-.main-information_text h2 {
-    font-size: 48px;
-    line-height: 50px;
-    font-family: "Cormorant", serif;
-    font-weight: 900;
+/************************************************************************БЛОК СТАТИСТИКИ************************************************************************/
+
+.statistics-1 {
+    padding: 20px;
 }
 
+.statistics-1 p{
+    font-size: 24px;
+}
+
+.s-left {
+    width: 50%;
+}
+
+.s-right {
+    width: 50%;
+}
+
+.count {
+    font-size: 60px !important;
+}
+
+/************************************************************************БЛОК СВЯЗИ************************************************************************/
+
+.background-contact-us {
+    background-color: #4b354b;
+    color: aliceblue;
+    padding: 0 10px;
+}
+
+.s-width {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 0;
+}
+
+.for-not-resized-photo {
+    width: 50%;
+    position: relative;
+}
+
+.for-not-resized-photo img {
+    width: 550px;
+    height: 617px;
+    object-fit: cover;
+    position: absolute;
+    border-radius: 20px;
+    bottom: -100px;
+    object-position: center;
+}
+
+.contact-us {
+    width: 50%;
+}
+
+/************************************************************************БЛОК КАРТОЧЕК************************************************************************/
+
+.card {
+    flex: 1;
+}
+
+.card-text {
+    flex: 1;
+}
+
+.for-card-flex {
+    height: 100%;
+}
+
+.for-card-flex p {
+    flex: 1;
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
